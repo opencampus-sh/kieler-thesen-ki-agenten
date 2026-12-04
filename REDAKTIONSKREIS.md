@@ -5,9 +5,9 @@ Er prüft Vorschläge, diskutiert sie und entscheidet, was übernommen wird.
 
 | Name | Funktion / Institution |
 | --- | --- |
-| Steffen Brandt | opencampus.sh |
-| Mansoor Koshan | Legal Cognition |
-| Dennis Trautwein | ProbeLab Analytics |
+| XXX | XXX |
+| YYY | YYY |
+| ZZZ | ZZZ |
 
 Institutionsangaben dienen nur der Information.
 Die genannten Institutionen sind nicht Herausgeber der Thesen.
