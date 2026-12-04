@@ -7,7 +7,7 @@ Die Kieler Thesen sind aus der Veranstaltung **„Vom Werkzeug zum Akteur – KI
 - **Veranstalter:** opencampus.sh, Kiel Institut für Weltwirtschaft, ZBW – Leibniz-Informationszentrum Wirtschaft
 - **Gefördert durch:** Digitale Wirtschaft Schleswig-Holstein (DiWiSH) und Digital Learning Campus Schleswig-Holstein (DLC), finanziert aus Mitteln des Europäischen Fonds für regionale Entwicklung (EFRE) und des Landes Schleswig-Holstein
 
-> Die Nennung auf dieser Seite bedeutet nicht, dass die Personen oder Institutionen die Thesen mitzeichnen. Wer die Thesen mitträgt, steht in [MITZEICHNENDE.md](MITZEICHNENDE.md).
+> Die Nennung auf dieser Seite bedeutet nicht, dass die Personen oder Institutionen die Thesen mittragen. Wer die Thesen verantwortet, steht in [REDAKTIONSKREIS.md](REDAKTIONSKREIS.md).
 
 ## Programm
 

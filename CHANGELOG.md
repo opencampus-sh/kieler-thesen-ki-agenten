@@ -1,5 +1,13 @@
 # Changelog
 
+## Unveröffentlicht
+
+- **Redaktionskreis statt Mitzeichnung:** Die Liste der Mitzeichnenden entfällt. Die Thesen werden von einem [Redaktionskreis](REDAKTIONSKREIS.md) verantwortet, der über Änderungen per Pull Request entscheidet.
+- **Neu:** [BEGRIFFE.md](BEGRIFFE.md) mit gemeinsamen Definitionen, insbesondere der Unterscheidung zwischen persönlichen Agenten und Unternehmensagenten
+- **Neu:** Ordner [`entwuerfe/`](entwuerfe/) für Regelungsvorschläge bis hin zu Gesetzentwürfen, mit Vorlagen im üblichen Format (Vorblatt, Normtext, Begründung); ersetzt den Ordner `gestaltung/`
+- **Neu:** Ordner [`umsetzung/`](umsetzung/) für Prüflisten und Skills
+- Inhalt der Thesen unverändert
+
 ## Version 0.1 (Entwurf) – November 2026
 
 Erster öffentlicher Entwurf zur Abstimmung mit den Mitwirkenden.
@@ -17,4 +25,4 @@ Grundlage ist das Thesenpapier zur Veranstaltung „Vom Werkzeug zum Akteur“ (
 
 ## Geplant: Version 1.0
 
-Erscheint mit der offiziellen Veröffentlichung, nach Abstimmung mit allen Mitzeichnenden.
+Erscheint mit der offiziellen Veröffentlichung, nach Abstimmung im Redaktionskreis.
