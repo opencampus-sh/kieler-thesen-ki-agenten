@@ -42,21 +42,21 @@ Die Thesen sind aus der Veranstaltung „Vom Werkzeug zum Akteur – KI-Agenten 
 
 Die Thesen sind zugleich ein Produkt der Community von [Coding.Waterkant](https://coding.waterkant.sh), der Machine-Learning-Initiative von opencampus.sh. Viele der Mitwirkenden sind Teil dieser Community oder begleiten sie seit Jahren.
 
-Die Veranstaltung wurde von opencampus.sh, dem Kiel Institut für Weltwirtschaft und der ZBW – Leibniz-Informationszentrum Wirtschaft ausgerichtet. Die Thesen werden von den Mitzeichnenden persönlich getragen. Die veranstaltenden Institutionen sind nicht Herausgeber der Thesen.
+Die Veranstaltung wurde von opencampus.sh, dem Kiel Institut für Weltwirtschaft und der ZBW – Leibniz-Informationszentrum Wirtschaft ausgerichtet. Die Thesen werden von einem [Redaktionskreis](REDAKTIONSKREIS.md) verantwortet. Die veranstaltenden Institutionen sind nicht Herausgeber der Thesen.
 
 Programm, Mitwirkende und Folien der Veranstaltung findest Du in [VERANSTALTUNG.md](VERANSTALTUNG.md).
 
-## Mitzeichnende
+## Von Thesen zu Gesetzentwürfen
 
-Wer die Thesen mitträgt, steht in [MITZEICHNENDE.md](MITZEICHNENDE.md).
+Aus den Thesen sollen konkrete Regelungsvorschläge werden: Vertragsmodelle, offene Standards und Formulierungsentwürfe für Gesetze. Sie entstehen im Ordner [`entwuerfe/`](entwuerfe/), auf Grundlage gemeinsamer [Begriffe](BEGRIFFE.md). Daraus abgeleitete Prüflisten und Skills für Agenten sammelt der Ordner [`umsetzung/`](umsetzung/).
 
 ## Mitmachen
 
 Die Thesen sind bewusst zugespitzt und laden zum Widerspruch ein. Du kannst
 
 - **kommentieren:** zu jeder These ein Issue eröffnen oder eine Diskussion starten,
-- **weiterentwickeln:** im Ordner [`gestaltung/`](gestaltung/) Hintergründe und konkrete Vorschläge ergänzen, bis hin zu Formulierungsentwürfen für Gesetze,
-- **mitzeichnen:** dich in die Liste der Mitzeichnenden eintragen.
+- **Änderungen vorschlagen:** an den Thesen oder Begriffen, als Pull Request,
+- **an Entwürfen mitarbeiten:** im Ordner [`entwuerfe/`](entwuerfe/) Regelungsvorschläge kommentieren oder neue beginnen.
 
 Wie das im Einzelnen funktioniert, steht in [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -65,10 +65,12 @@ Wie das im Einzelnen funktioniert, steht in [CONTRIBUTING.md](CONTRIBUTING.md).
 | Datei / Ordner | Inhalt |
 | --- | --- |
 | [`THESEN.md`](THESEN.md) | Die 15 Thesen mit Gestaltungsansätzen, offenen Fragen und nächsten Schritten |
-| [`MITZEICHNENDE.md`](MITZEICHNENDE.md) | Wer die Thesen mitträgt |
+| [`BEGRIFFE.md`](BEGRIFFE.md) | Gemeinsame Definitionen, etwa persönliche Agenten und Unternehmensagenten |
+| [`REDAKTIONSKREIS.md`](REDAKTIONSKREIS.md) | Wer die Thesen verantwortet und wie entschieden wird |
 | [`VERANSTALTUNG.md`](VERANSTALTUNG.md) | Programm, Mitwirkende und Folien der Veranstaltung |
-| [`gestaltung/`](gestaltung/) | Hintergründe und konkrete Vorschläge zu einzelnen Thesen |
-| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Wie man kommentiert, beiträgt und mitzeichnet |
+| [`entwuerfe/`](entwuerfe/) | Regelungsvorschläge: Vertragsmodelle, Standards, Gesetzentwürfe |
+| [`umsetzung/`](umsetzung/) | Prüflisten und Skills, abgeleitet aus den Entwürfen |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Wie man kommentiert und beiträgt |
 | [`CHANGELOG.md`](CHANGELOG.md) | Änderungen zwischen den Versionen |
 
 ## Lizenz

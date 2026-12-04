@@ -1,6 +1,6 @@
 # Mitmachen
 
-Die Kieler Thesen sind bewusst zugespitzt. Sie sollen Widerspruch auslösen und durch die Diskussion besser werden. Es gibt drei Wege, sich zu beteiligen.
+Die Kieler Thesen sind bewusst zugespitzt. Sie sollen Widerspruch auslösen und durch die Diskussion besser werden. Es gibt mehrere Wege, sich zu beteiligen.
 
 ## Kommentieren und widersprechen
 
@@ -9,28 +9,29 @@ Die Kieler Thesen sind bewusst zugespitzt. Sie sollen Widerspruch auslösen und 
 
 Begründe Deinen Standpunkt möglichst mit Argumenten oder Quellen. Widerspruch ist ausdrücklich willkommen.
 
-## Weiterentwickeln
+## Änderungen vorschlagen
 
-Der Ordner [`gestaltung/`](gestaltung/) sammelt Hintergründe und konkrete Vorschläge zu einzelnen Thesen, zum Beispiel Formulierungsentwürfe für Gesetze, Standards oder Prüflisten.
+Änderungen an den Thesen, an den [Begriffen](BEGRIFFE.md) oder an Entwürfen reichst Du als Pull Request ein.
+Beschreibe kurz, was Du änderst und warum.
+Über die Übernahme entscheidet der [Redaktionskreis](REDAKTIONSKREIS.md).
 
-1. Lege für eine These einen Ordner nach dem Muster `NN-stichwort` an, zum Beispiel `03-treuepflicht`.
-2. Nutze die Vorlagen aus [`gestaltung/_vorlage/`](gestaltung/_vorlage/).
-3. Reiche Deinen Beitrag als Pull Request ein.
+Ohne GitHub-Konto kannst Du Vorschläge auch per E-Mail an [team@coding.waterkant.sh](mailto:team@coding.waterkant.sh) schicken.
 
-**Wichtig bei Gesetzes- und Regelungsentwürfen:** Kennzeichne sie als *Diskussionsentwurf*. Sie sind keine Rechtsberatung und werden nicht automatisch von den Mitzeichnenden getragen.
+## An Entwürfen mitarbeiten
 
-## Mitzeichnen
+Im Ordner [`entwuerfe/`](entwuerfe/) entstehen konkrete Regelungsvorschläge, von Vertragsmodellen über Standards bis zu Gesetzentwürfen.
 
-Du möchtest die Thesen unterstützen?
+1. Kommentiere bestehende Entwürfe direkt im Pull Request oder in einem Issue.
+2. Für einen neuen Entwurf eröffne zuerst ein Issue, damit wir klären können, ob es schon ähnliche Arbeit gibt.
+3. Lege dann einen Ordner nach dem Regelungsgegenstand an, zum Beispiel `loyalitaet-agentendienste`, und nutze die Vorlagen aus [`entwuerfe/_vorlage/`](entwuerfe/_vorlage/).
 
-- **Mit GitHub-Konto:** Trage Dich in [MITZEICHNENDE.md](MITZEICHNENDE.md) in alphabetischer Reihenfolge ein, mit Name, Funktion oder Institution und der Version, die Du mitzeichnest, und reiche das als Pull Request ein.
-- **Ohne GitHub-Konto:** Schreib eine E-Mail an [team@coding.waterkant.sh](mailto:team@coding.waterkant.sh). Wir tragen Dich dann ein.
+**Wichtig:** Entwürfe sind *Diskussionsentwürfe* und keine Rechtsberatung.
+Schreibe einen Satz pro Zeile, dann lassen sich Änderungen genau nachvollziehen.
 
 ## Versionen
 
-- **Die Thesen selbst** ([THESEN.md](THESEN.md)) bleiben innerhalb einer Version stabil. Inhaltliche Änderungen erscheinen nur in einer neuen, im [CHANGELOG](CHANGELOG.md) begründeten Version.
-- **Der Ordner `gestaltung/`** darf frei wachsen. Er wird nicht mitgezeichnet.
-- **Mitzeichnungen** gelten für die angegebene Version. Bei einer neuen Version fragen wir die Mitzeichnenden, ob sie auch diese mittragen.
+- **Die Thesen** ([THESEN.md](THESEN.md)) bleiben innerhalb einer Version stabil. Inhaltliche Änderungen erscheinen in einer neuen, im [CHANGELOG](CHANGELOG.md) begründeten Version.
+- **Entwürfe** haben einen eigenen Status (Idee, Entwurf, Im Review, Abgestimmt), unabhängig von der Version der Thesen.
 
 ## Umgangsformen
 
